@@ -2,9 +2,11 @@
 
 ## Overview
 
-Initial implementation of the Diabetes Core Dataset (DIA-Core) is underway in the North East and North Cumbria (NENC) Secure Data Environment (SDE), using primary care data from two GP practices.
+Implementation of the Diabetes Core Dataset (DIA-Core) is underway in the North East and North Cumbria (NENC) Secure Data Environment (SDE), initially using primary care data from two GP practices: one using EMIS and one using TPP.
 
-The initial phase focuses on Stage 1 of the DIA-Core implementation framework: identification of the diabetes cohort within the underlying primary care population and derivation of selected core demographic variables. This provides a starting point for evaluating the implementation of the framework across different regional SDEs and primary care data sources.
+The initial work focuses on identifying the diabetes cohort, deriving selected core variables, and refining the codelists and algorithms across the two primary care clinical systems. This will help identify differences in data structure, availability and clinical coding, and support the development of a consistent and reproducible approach to implementing DIA-Core.
+
+Implementation will subsequently be expanded to all 104 GP practices included in the project, alongside linked secondary care data from two acute trusts, where available.
 
 ## Initial cohort characteristics
 
@@ -47,4 +49,4 @@ Demographic checks will be undertaken in both the diabetes and non-diabetes popu
 
 ## Next steps
 
-Subsequent work will focus on classification of diabetes type, derivation of the remaining DIA-Core variables, and assessment of data availability and consistency across SDEs. Findings from the initial implementation will inform further refinement of the framework and its application to wider populations.
+Findings from the two GP practices will inform refinement of the codelists and algorithms, classification of diabetes type and derivation of the remaining DIA-Core variables. The refined framework will be applied across all 104 GP practices, incorporating linked secondary care data from the two acute trusts where available, and assessing consistency across data sources.
