@@ -1,8 +1,8 @@
 ---
-title: Data requirements
+title: "Stage 0: Data specification"
 ---
 
-# Data requirements for implementing the Diabetes Core Dataset
+# Stage 0: Data specification for implementing the Diabetes Core Dataset
 
 ## Overview
 
