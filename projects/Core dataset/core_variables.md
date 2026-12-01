@@ -1,5 +1,5 @@
 ---
-title: Derivation of core variables
+title: "Stage 2: Derivation of core variables"
 ---
 
 # Stage 2: Derivation of the remaining DIA-Core variables
