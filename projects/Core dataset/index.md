@@ -20,7 +20,13 @@ The DIA-Core implementation framework is designed to support consistent and repr
 
 The DIA-Core implementation framework is under active development as part of the HDRS Technical Transformation project. Guidance is provided for all 30 core dataset variables, although some codelists and phenotype definitions require further refinement. Implementation and evaluation within the North East and North Cumbria SDE will inform subsequent updates.
 
-Implementation involves two main stages:
+Implementation involves three stages:
+
+### Stage 0: Data specification
+
+Mapping local data structures to the standardised input data requirements, including logical tables, variables and coding systems, and identifying gaps in data availability.
+
+[View Stage 0 data specification](data_requirements.md).
 
 ### Stage 1: Diabetes cohort ascertainment and classification
 
@@ -40,7 +46,7 @@ Extraction, cleaning and derivation of demographic information, clinical measure
 
 ```mermaid
 flowchart TD
-    A[Local SDE data] --> B[Map to standardised input data requirements]
+    A[Local SDE data] --> B[Stage 0: Data specification and mapping]
     B --> C[Stage 1: Diabetes cohort ascertainment and classification]
     C --> D[Stage 2: Derivation of remaining core variables]
     D --> E[Diabetes Core Dataset]
