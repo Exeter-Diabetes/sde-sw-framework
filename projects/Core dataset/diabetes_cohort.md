@@ -1,5 +1,5 @@
 ---
-title: Diabetes cohort ascertainment
+title: "Stage 1: Diabetes cohort ascertainment"
 ---
 
 # Stage 1: Diabetes cohort ascertainment and classification
