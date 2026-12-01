@@ -16,35 +16,61 @@ nav:
   - index.md
   - Code lists:
       - Conditions:
-          - "code_lists/conditions/cardiovascular disease/index.md"
-          - "code_lists/conditions/chronic kidney disease/index.md"
-          - "code_lists/conditions/diabetes/index.md"
-          - "code_lists/conditions/foot complications/index.md"
-          - "code_lists/conditions/hyperglycaemic crisis/index.md"
-          - "code_lists/conditions/retinopathy/index.md"
+          - "Cardiovascular disease":
+              - "code_lists/conditions/cardiovascular disease/index.md"
+          - "Chronic kidney disease":
+              - "code_lists/conditions/chronic kidney disease/index.md"
+          - "Diabetes":
+              - "code_lists/conditions/diabetes/index.md"
+          - "Foot complications":
+              - "code_lists/conditions/foot complications/index.md"
+          - "Hyperglycaemic crisis":
+              - "code_lists/conditions/hyperglycaemic crisis/index.md"
+          - "Retinopathy":
+              - "code_lists/conditions/retinopathy/index.md"
       - Investigations:
-          - "code_lists/investigations/ACR/index.md"
-          - "code_lists/investigations/ALT/index.md"
-          - "code_lists/investigations/Blood pressure/index.md"
-          - "code_lists/investigations/BMI/index.md"
-          - "code_lists/investigations/eGFR/index.md"
-          - "code_lists/investigations/HbA1c/index.md"
-          - "code_lists/investigations/HDL/index.md"
-          - "code_lists/investigations/Height/index.md"
-          - "code_lists/investigations/Total cholesterol/index.md"
-          - "code_lists/investigations/Triglycerides/index.md"
-          - "code_lists/investigations/Weight/index.md"
+          - "ACR":
+              - "code_lists/investigations/ACR/index.md"
+          - "ALT":
+              - "code_lists/investigations/ALT/index.md"
+          - "Blood pressure":
+              - "code_lists/investigations/Blood pressure/index.md"
+          - "BMI":
+              - "code_lists/investigations/BMI/index.md"
+          - "EGFR":
+              - "code_lists/investigations/eGFR/index.md"
+          - "HbA1c":
+              - "code_lists/investigations/HbA1c/index.md"
+          - "HDL":
+              - "code_lists/investigations/HDL/index.md"
+          - "Height":
+              - "code_lists/investigations/Height/index.md"
+          - "Total cholesterol":
+              - "code_lists/investigations/Total cholesterol/index.md"
+          - "Triglycerides":
+              - "code_lists/investigations/Triglycerides/index.md"
+          - "Weight":
+              - "code_lists/investigations/Weight/index.md"
       - Medications:
-          - "code_lists/medications/antiplatelet medications/index.md"
-          - "code_lists/medications/blood pressure lowering medications/index.md"
-          - "code_lists/medications/CGM/index.md"
-          - "code_lists/medications/diabetes medications/index.md"
-          - "code_lists/medications/lipid lowering medications/index.md"
+          - "Antiplatelet medications":
+              - "code_lists/medications/antiplatelet medications/index.md"
+          - "Blood pressure lowering medications":
+              - "code_lists/medications/blood pressure lowering medications/index.md"
+          - "CGM":
+              - "code_lists/medications/CGM/index.md"
+          - "Diabetes medications":
+              - "code_lists/medications/diabetes medications/index.md"
+          - "Lipid lowering medications":
+              - "code_lists/medications/lipid lowering medications/index.md"
       - Sociodemographics:
-          - "code_lists/sociodemographics/alcohol status/index.md"
-          - "code_lists/sociodemographics/date of birth/index.md"
-          - "code_lists/sociodemographics/ethnicity/index.md"
-          - "code_lists/sociodemographics/smoking status/index.md"
+          - "Alcohol status":
+              - "code_lists/sociodemographics/alcohol status/index.md"
+          - "Date of birth":
+              - "code_lists/sociodemographics/date of birth/index.md"
+          - "Ethnicity":
+              - "code_lists/sociodemographics/ethnicity/index.md"
+          - "Smoking status":
+              - "code_lists/sociodemographics/smoking status/index.md"
   - Projects:
       - Core dataset:
           - 'projects/Core dataset/index.md'
