@@ -1477,6 +1477,15 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#stage-0-data-specification" class="md-nav__link">
+    <span class="md-ellipsis">
+      Stage 0: Data specification
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#stage-1-diabetes-cohort-ascertainment-and-classification" class="md-nav__link">
     <span class="md-ellipsis">
       Stage 1: Diabetes cohort ascertainment and classification
@@ -1559,7 +1568,10 @@
 <h2 id="implementing-the-diabetes-core-dataset">Implementing the Diabetes Core Dataset</h2>
 <p>The DIA-Core implementation framework is designed to support consistent and reproducible implementation across Secure Data Environments (SDEs) and other routinely collected health data sources.</p>
 <p>The DIA-Core implementation framework is under active development as part of the HDRS Technical Transformation project. Guidance is provided for all 30 core dataset variables, although some codelists and phenotype definitions require further refinement. Implementation and evaluation within the North East and North Cumbria SDE will inform subsequent updates.</p>
-<p>Implementation involves two main stages:</p>
+<p>Implementation involves three stages:</p>
+<h3 id="stage-0-data-specification">Stage 0: Data specification</h3>
+<p>Mapping local data structures to the standardised input data requirements, including logical tables, variables and coding systems, and identifying gaps in data availability.</p>
+<p><a href="data_requirements.html">View Stage 0 data specification</a>.</p>
 <h3 id="stage-1-diabetes-cohort-ascertainment-and-classification">Stage 1: Diabetes cohort ascertainment and classification</h3>
 <p>Identification of individuals with diabetes, estimation of diabetes diagnosis date and age at diagnosis, and classification of diabetes type using algorithms developed by the BHF HDR UK Diabetes Data Science Catalyst (DDSC).</p>
 <p><a href="diabetes_cohort.html">View Stage 1 implementation guidance</a>.</p>
@@ -1569,7 +1581,7 @@
 <p>&nbsp;</p>
 <h2 id="implementation-pathway">Implementation pathway</h2>
 <pre class="mermaid"><code>flowchart TD
-    A[Local SDE data] --&gt; B[Map to standardised input data requirements]
+    A[Local SDE data] --&gt; B[Stage 0: Data specification and mapping]
     B --&gt; C[Stage 1: Diabetes cohort ascertainment and classification]
     C --&gt; D[Stage 2: Derivation of remaining core variables]
     D --&gt; E[Diabetes Core Dataset]
