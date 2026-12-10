@@ -14,9 +14,9 @@ The table below summarises the initial diabetes cohort and its demographic chara
 
 | Characteristic | Combined GP practice population |
 | :--- | ---: |
-| Total population, n | |
-| Individuals with diabetes, n | |
-| Individuals with diabetes, % of total population | |
+| Total population, n | 63331 |
+| Individuals with diabetes, n | 4738 |
+| Individuals with diabetes, % of total population | 7.48% |
 | **Demographic characteristics of individuals with diabetes** | |
 | Male, % | |
 | Female, % | |
@@ -30,17 +30,17 @@ Alongside cohort identification, we plan to undertake a series of initial data q
 
 | Data quality check | Measure | Result |
 | :--- | :--- | ---: |
-| Patient identifiers | Number of missing patient identifiers | |
+| Patient identifiers | Number of missing patient identifiers | 0 |
 | Patient identifiers | Number of duplicate patient identifiers in the patient-level dataset | |
-| Cohort consistency | Number of patients appearing in both diabetes and non-diabetes cohorts | |
-| Diabetes prevalence | Percentage of the population identified as having diabetes, by practice | |
-| Sex | Percentage with missing or unknown sex | |
-| Age | Percentage with missing or invalid age | |
-| Age | Minimum and maximum age (years) | |
-| Ethnicity | Percentage with missing or unknown ethnicity | |
-| Registration dates | Percentage with missing registration start date | |
-| Date consistency | Number of patients with registration end date before registration start date | |
-| Clinical data linkage | Percentage of the diabetes cohort with linked clinical observation records | |
+| Cohort consistency | Number of patients appearing in both diabetes and non-diabetes cohorts | 0 |
+| Diabetes prevalence | Percentage of the population identified as having diabetes, by practice | A83010 9.97 A85006 5.94|
+| Sex | Percentage with missing or unknown sex | ~0% (4)  |
+| Age | Percentage with missing or invalid age |0.18% (n = 116) |
+| Age | Minimum and maximum age (years) |0-120 (placed cutoff at 115 for datast) |
+| Ethnicity | Percentage with missing or unknown ethnicity | 604 |
+| Registration dates | Percentage with missing registration start date | ~0% (1) |
+| Date consistency | Number of patients with registration end date before registration start date | 0 |
+| Clinical data linkage | Percentage of the diabetes cohort with linked clinical observation records | 100% |
 | Prescribing data linkage | Percentage of the diabetes cohort with linked prescribing records | |
 | HbA1c | Percentage of the diabetes cohort with at least one valid numeric HbA1c measurement | |
 | HbA1c | Percentage of HbA1c measurements with missing or implausible values after unit harmonisation | |
