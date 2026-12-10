@@ -35,8 +35,8 @@ Alongside cohort identification, we plan to undertake a series of initial data q
 | Cohort consistency | Number of patients appearing in both diabetes and non-diabetes cohorts | 0 |
 | Diabetes prevalence | Percentage of the population identified as having diabetes, by practice | A83010 9.97 A85006 5.94|
 | Sex | Percentage with missing or unknown sex | ~0% (4)  |
-| Age | Percentage with missing or invalid age |0.18% (n = 116) |
-| Age | Minimum and maximum age (years) |0-120 (placed cutoff at 115 for datast) |
+| Age | Percentage with missing or invalid age |0.18% (116) |
+| Age | Minimum and maximum age (years) |0-120 |
 | Ethnicity | Percentage with missing or unknown ethnicity | 604 |
 | Registration dates | Percentage with missing registration start date | ~0% (1) |
 | Date consistency | Number of patients with registration end date before registration start date | 0 |
