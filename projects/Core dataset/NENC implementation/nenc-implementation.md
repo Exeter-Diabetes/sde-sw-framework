@@ -38,18 +38,18 @@ Alongside cohort identification, we plan to undertake a series of initial data q
 | Age | Percentage with missing or invalid age |0.18% (116) |
 | Age | Minimum and maximum age (years) | 0-120 |
 | Ethnicity | Percentage with missing or unknown ethnicity | 604 |
-| Regi18tration dates | Percentage with missing registration start date | ~0% (1) |
+| Regitration dates | Percentage with missing registration start date | ~0% (1) |
 | Registration | Percentage of patients  not permanently registered at a practice in the set | 3107 | (only at TPP practices)
 | Multiple Registration | Number of patients simultaneously registered at multipul practices| 13 |
 | Date consistency | Number of patients with registration end date before registration start date | 0 |
 | Clinical data linkage | Percentage of the diabetes cohort with linked clinical observation records | 100% |
-| Prescribing data linkage | Percentage of the diabetes cohort with linked prescribing records |  |
-| HbA1c | Percentage of the diabetes cohort with at least one valid numeric HbA1c measurement | |
-| HbA1c | Percentage of HbA1c measurements with missing or implausible values after unit harmonisation | |
-| medications| repeat prescriptions date
+| Prescribing data linkage | Percentage of the diabetes cohort with linked prescribing records | 99.8% (4727) |
+| HbA1c | Percentage of the diabetes cohort with at least one valid numeric HbA1c measurement | 96.8% (4586) |
+| HbA1c | Percentage of HbA1c measurements with missing or implausible values after unit harmonisation |  |
+| medications| repeat prescriptions date ||
 
 | Diabetes Codes | Number of diabetes classified patients with no Diabetes Codes | 593 |
-| Diabetes Codes | Number of patients with conflicting diabetes diagnosis codes||
+| Diabetes Codes | Number of patients with conflicting diabetes diagnosis codes|  |
 
 Demographic checks will be undertaken in both the diabetes and non-diabetes populations where the relevant variables are available. Checks requiring longitudinal clinical or prescribing data will initially be restricted to the diabetes cohort. The findings will help identify any differences in data availability or recording between practices and inform subsequent derivation of DIA-Core variables.
 
