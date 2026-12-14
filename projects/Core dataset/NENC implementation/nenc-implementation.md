@@ -36,7 +36,7 @@ Alongside cohort identification, we plan to undertake a series of initial data q
 | Diabetes prevalence | Percentage of the population identified as having diabetes, by practice | TPP 9.97 EMIS 5.94|
 | Sex | Percentage with missing or unknown sex | ~0% (4)  |
 | Age | Percentage with missing or invalid age |0.18% (116) |
-| Age | Minimum and maximum age (years) |0-120 |
+| Age | Minimum and maximum age (years) | 0-120 |
 | Ethnicity | Percentage with missing or unknown ethnicity | 604 |
 | Regi18tration dates | Percentage with missing registration start date | ~0% (1) |
 | Registration | Percentage of patients  not permanently registered at a practice in the set | 3107 | (only at TPP practices)
