@@ -40,7 +40,7 @@ Alongside cohort identification, we plan to undertake a series of initial data q
 | Ethnicity | Percentage with missing or unknown ethnicity | 604 |
 | Regitration dates | Percentage with missing registration start date | ~0% (1) |
 | Registration | Percentage of patients  not permanently registered at a practice in the set | 3107 | (only at TPP practices)
-| Multiple Registration | Number of patients simultaneously registered at multipul practices| 13 |
+| Multiple Registration | Number of patients simultaneously registered at multiple practices| 13 |
 | Date consistency | Number of patients with registration end date before registration start date | 0 |
 | Clinical data linkage | Percentage of the diabetes cohort with linked clinical observation records | 100% |
 | Prescribing data linkage | Percentage of the diabetes cohort with linked prescribing records | 99.8% (4727) |
