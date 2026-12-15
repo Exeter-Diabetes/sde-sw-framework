@@ -47,7 +47,6 @@ Alongside cohort identification, we plan to undertake a series of initial data q
 | HbA1c | Percentage of the diabetes cohort with at least one valid numeric HbA1c measurement | 96.8% (4586) |
 | HbA1c | Percentage of HbA1c measurements with missing or implausible values after unit harmonisation |  |
 | medications| repeat prescriptions date ||
-
 | Diabetes Codes | Number of diabetes classified patients with no Diabetes Codes | 593 |
 | Diabetes Codes | Number of patients with conflicting diabetes diagnosis codes|  |
 
